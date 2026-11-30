@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+results/g1/registry_latest.jsonl
+results/registry_check_20261129/versions.jsonl

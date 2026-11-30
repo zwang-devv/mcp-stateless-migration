@@ -1,0 +1,164 @@
+{
+ "x2_cutoff": "2026-11-24T11:45:32Z",
+ "n": 1000,
+ "by_group": {
+  "all": {
+   "n": 1000,
+   "at_x2": {
+    "same_url": 984,
+    "not_in_registry_now": 9,
+    "changed_url": 6,
+    "remote_removed": 1
+   },
+   "now": {
+    "same_url": 983,
+    "not_in_registry_now": 9,
+    "changed_url": 7,
+    "remote_removed": 1
+   },
+   "x2_era_by_at_x2": {
+    "changed_url": {
+     "auth": 4,
+     "dual-era": 1,
+     "legacy-only": 1
+    },
+    "not_in_registry_now": {
+     "unreachable": 3,
+     "legacy-only": 2,
+     "other": 3,
+     "auth": 1
+    },
+    "remote_removed": {
+     "unreachable": 1
+    },
+    "same_url": {
+     "legacy-only": 397,
+     "auth": 270,
+     "unreachable": 115,
+     "dual-era": 122,
+     "other": 54,
+     "modern-only": 26
+    }
+   }
+  },
+  "classifiable -> unclassifiable": {
+   "n": 86,
+   "at_x2": {
+    "same_url": 78,
+    "not_in_registry_now": 5,
+    "changed_url": 3
+   },
+   "now": {
+    "same_url": 78,
+    "not_in_registry_now": 5,
+    "changed_url": 3
+   },
+   "x2_era_by_at_x2": {
+    "changed_url": {
+     "auth": 3
+    },
+    "not_in_registry_now": {
+     "unreachable": 3,
+     "other": 2
+    },
+    "same_url": {
+     "unreachable": 65,
+     "other": 8,
+     "auth": 5
+    }
+   }
+  },
+  "classifiable at both": {
+   "n": 513,
+   "at_x2": {
+    "same_url": 510,
+    "not_in_registry_now": 2,
+    "changed_url": 1
+   },
+   "now": {
+    "same_url": 510,
+    "not_in_registry_now": 2,
+    "changed_url": 1
+   },
+   "x2_era_by_at_x2": {
+    "changed_url": {
+     "legacy-only": 1
+    },
+    "not_in_registry_now": {
+     "legacy-only": 2
+    },
+    "same_url": {
+     "legacy-only": 392,
+     "dual-era": 92,
+     "modern-only": 26
+    }
+   }
+  },
+  "migrated (legacy-only -> modern-capable)": {
+   "n": 27,
+   "at_x2": {
+    "same_url": 26,
+    "changed_url": 1
+   },
+   "now": {
+    "same_url": 26,
+    "changed_url": 1
+   },
+   "x2_era_by_at_x2": {
+    "changed_url": {
+     "dual-era": 1
+    },
+    "same_url": {
+     "dual-era": 26
+    }
+   }
+  },
+  "unclassifiable -> classifiable": {
+   "n": 9,
+   "at_x2": {
+    "same_url": 9
+   },
+   "now": {
+    "same_url": 9
+   },
+   "x2_era_by_at_x2": {
+    "same_url": {
+     "legacy-only": 5,
+     "dual-era": 4
+    }
+   }
+  },
+  "unclassifiable at both": {
+   "n": 365,
+   "at_x2": {
+    "same_url": 361,
+    "not_in_registry_now": 2,
+    "remote_removed": 1,
+    "changed_url": 1
+   },
+   "now": {
+    "same_url": 360,
+    "changed_url": 2,
+    "not_in_registry_now": 2,
+    "remote_removed": 1
+   },
+   "x2_era_by_at_x2": {
+    "changed_url": {
+     "auth": 1
+    },
+    "not_in_registry_now": {
+     "other": 1,
+     "auth": 1
+    },
+    "remote_removed": {
+     "unreachable": 1
+    },
+    "same_url": {
+     "auth": 265,
+     "unreachable": 50,
+     "other": 46
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "eligible": 422,
+ "migrations": 27,
+ "A_oct_discover_status_among_migrations": {
+  "401": 17,
+  "400": 6,
+  "200": 4
+ },
+ "A_migrations_oct_discover_401_403": 17,
+ "A_usefulapi_migrations_oct_discover_401_403": 16,
+ "A_excl_oct_401_403": {
+  "eligible": 386,
+  "migrations": 10,
+  "share": 0.025906735751295335
+ },
+ "B_migrations_serverinfo_version_changed": 22,
+ "B_usefulapi_migrations": 16,
+ "B_usefulapi_version_changed": 16,
+ "B_usefulapi_version_pairs": {
+  "1.22.0->1.41.4": 1,
+  "1.8.0->1.27.4": 4,
+  "1.21.0->1.40.4": 7,
+  "1.8.0->1.27.5": 1,
+  "1.21.0->1.40.5": 2,
+  "1.21.0->1.41.0": 1
+ },
+ "B_nonmigrating_eligible_version_changed": 77,
+ "C_legacy_version_changed_both_ok": {
+  "2025-06-18->2025-11-25": 19,
+  "2024-11-05->2025-11-25": 1,
+  "2026-07-28->2025-11-25": 2
+ },
+ "C_of_which_in_migrations": {
+  "2025-06-18->2025-11-25": 19
+ },
+ "D_x1_discover_ok": 127,
+ "D_x1_lists_2026_07_28": 127,
+ "D_x2_discover_ok": 149,
+ "D_x2_lists_2026_07_28": 149,
+ "E_entries_with_history": 991,
+ "E_first_published_after_2026_08_25": 581,
+ "E_first_published_after_revision_2026_07_28": 718
+}

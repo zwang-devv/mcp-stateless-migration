@@ -1,0 +1,4 @@
+7a1ccac9fc67bc08dc3660b44a5bb0b7cb80755e5657444e835007efc7e70393  scripts/report_transitions.py
+2026-11-24T11:48:26Z
+0f830fbd1f698c0e965acdc7683a2d8963083deec7478340ede556e0ed4e0c65  scripts/report_transitions.py
+label-only f-string fix (no definition change) 2026-11-24T11:48:42Z, still before x2 finished

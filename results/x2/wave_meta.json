@@ -1,0 +1,7 @@
+{
+ "wave": "x2",
+ "started_at": "2026-11-24T11:45:32Z",
+ "sample_from": "results/x1/sample.json",
+ "probe_x1_sha256": "ff6e29a9a7c24ce2461d8f52b72eedeeb1619cbb32902bc3b3afc258790ceec1",
+ "probe_g1_sha256": "02d6b18916ff97b33144dc2c33909bf3001b4279e646d1983d632f3d4a6f0955"
+}
